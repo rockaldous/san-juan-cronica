@@ -4,60 +4,122 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>San Juan: Crónica de una Resurrección</title>
 
 <style>
+
 body{
-font-family: Arial, sans-serif;
-background:#f4f1ea;
-margin:0;
-padding:40px;
-text-align:center;
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#ece7dc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
 }
 
-.container{
-max-width:800px;
-margin:auto;
-background:white;
-padding:30px;
-border-radius:12px;
-box-shadow:0 0 10px rgba(0,0,0,0.1);
+.contenedor{
+    width:380px;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,.20);
+    text-align:center;
 }
 
 h1{
-color:#5a2d0c;
+    color:#5b2c06;
+    margin-bottom:10px;
 }
 
-p{
-font-size:18px;
-line-height:1.6;
+h2{
+    font-size:18px;
+    color:#666;
+    margin-bottom:35px;
+    font-weight:normal;
 }
 
-.aviso{
-margin-top:25px;
-padding:15px;
-background:#f8f4e8;
-border-left:5px solid #b8860b;
+input{
+    width:100%;
+    padding:14px;
+    font-size:18px;
+    border-radius:8px;
+    border:1px solid #bbb;
+    box-sizing:border-box;
 }
+
+button{
+    margin-top:20px;
+    width:100%;
+    padding:15px;
+    font-size:18px;
+    background:#5b2c06;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#7b4215;
+}
+
+#error{
+    color:red;
+    margin-top:20px;
+    font-weight:bold;
+    display:none;
+}
+
 </style>
 
 </head>
 
 <body>
 
-<div class="container">
+<div class="contenedor">
 
-<h1>San Juan: Crónica de una Resurrección</h1>
+<h1>San Juan</h1>
 
-<p>
-Bienvenido al recorrido patrimonial sobre el terremoto de 1944 y la reconstrucción de la ciudad de San Juan.
-</p>
+<h2>Crónica de una Resurrección</h2>
 
-<div class="aviso">
-Esta es la primera versión de prueba del sitio.
+<input
+type="password"
+id="clave"
+placeholder="Ingrese la contraseña">
+
+<button onclick="entrar()">
+Entrar
+</button>
+
+<div id="error">
+Contraseña incorrecta
 </div>
 
 </div>
+
+<script>
+
+function entrar(){
+
+let clave=document.getElementById("clave").value;
+
+if(clave=="1234"){
+
+alert("Bienvenido al recorrido.");
+
+}else{
+
+document.getElementById("error").style.display="block";
+
+}
+
+}
+
+</script>
 
 </body>
+
 </html>
